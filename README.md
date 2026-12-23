@@ -9,7 +9,7 @@
 </p>
 
 > 🛰️ **Ecological Remote Sensing Researcher | Full-Stack Developer | Linux Enthusiast**
-> 🎓 *Undergraduate @ Taiyuan University of Technology (TYUT)*
+
 ---
 
 ### 🛠️ Tech Stack
